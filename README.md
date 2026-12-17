@@ -4,7 +4,7 @@ Which customers contribute the most profit, and who might respond to a reminder 
 
 **Champion Loyalists account for 29.55% of purchasing customers and 46.44% of net profit.** Rising Stars bought most recently, averaging just under 10 days since their last order. Those two groups suggest different opportunities for retention.
 
-[Explore the segmentation notebook](clustering_rfm.ipynb) · [View the exploratory analysis](eda.ipynb) · [Browse the SQL queries](sql/)
+[Explore the segmentation notebook](notebooks/clustering_rfm.ipynb) · [View the exploratory analysis](notebooks/eda.ipynb) · [Browse the SQL queries](sql/)
 
 ## Customer segments
 
@@ -21,7 +21,7 @@ The segment names describe past behaviour. To measure whether a campaign works, 
 
 ## How the model works
 
-The [segmentation notebook](clustering_rfm.ipynb) groups orders by customer and calculates three features.
+The [segmentation notebook](notebooks/clustering_rfm.ipynb) groups orders by customer and calculates three features.
 
 - **Recency** counts days since the last order as of 1 November 2026, one day after the latest order in the dataset.
 - **Frequency** counts order IDs for each customer.
@@ -50,9 +50,9 @@ On Windows PowerShell, use `py -3.12 -m venv .venv` and `.\.venv\Scripts\Activat
 
 Open each notebook in JupyterLab and select **Run All Cells**.
 
-1. [Cleaning](cleaning.ipynb) inspects the [raw CSVs](data/raw/) and [data dictionary](data/data_dictionary.csv). The CSV export is commented out. The [cleaned files](data/clean/) are already included.
-2. [Exploratory analysis](eda.ipynb) loads the cleaned customers, orders and products.
-3. [RFM clustering](clustering_rfm.ipynb) builds the segments and compares their purchasing patterns by category and region.
+1. [Cleaning](notebooks/cleaning.ipynb) inspects the [raw CSVs](data/raw/) and [data dictionary](data/data_dictionary.csv). The CSV export is commented out. The [cleaned files](data/clean/) are already included.
+2. [Exploratory analysis](notebooks/eda.ipynb) loads the cleaned customers, orders and products.
+3. [RFM clustering](notebooks/clustering_rfm.ipynb) builds the segments and compares their purchasing patterns by category and region.
 
 The SQL queries run independently. With the SQLite command-line tool installed, try the following from the repository root.
 
